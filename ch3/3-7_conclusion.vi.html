@@ -260,6 +260,7 @@ footer h3{color:var(--text)}
 </style>
 
 
+
 <link rel="alternate" hreflang="ko" href="3-7_conclusion.html"><link rel="alternate" hreflang="en" href="3-7_conclusion.en.html"><link rel="alternate" hreflang="zh-CN" href="3-7_conclusion.zh.html"><link rel="alternate" hreflang="ja" href="3-7_conclusion.ja.html"><link rel="alternate" hreflang="uz" href="3-7_conclusion.uz.html"><link rel="alternate" hreflang="ru" href="3-7_conclusion.ru.html"><link rel="alternate" hreflang="vi" href="3-7_conclusion.vi.html"><link rel="alternate" hreflang="x-default" href="3-7_conclusion.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"IBM Plex Sans",system-ui,sans-serif}</style>
 <style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style></head>
 <body>
@@ -649,7 +650,7 @@ var LIMS=[['① Mẫu ngắn','3-1: lỗi ước lượng, thay thế và bất 
       ns.forEach(function(x,i){var y=T+i*rh; txt(ctx,x[1],L+102,y+rh*0.62,C.text,11,'right'); ctx.fillStyle=x[0]<300?C.fly:C.info; ctx.fillRect(sx2(0),y+rh*0.2,sx2(x[0])-sx2(0),rh*0.6); txt(ctx,x[0]+'ngày',sx2(x[0])+4,y+rh*0.64,C.text,10);}); txt(ctx,'Độ dài mẫu dùng để ước lượng (đỏ dưới 300 ngày)',L,18,C.muted,11);}
     else if(st.l===1){var rows=[['Quan sát hₜ',22.1],['Bền vững Pₜ',306.3],['Tạm thời Tₜ',183.6]], sx3=scaler(0,330,L+70,W-R), rh3=(H-T-10)/3; rows.forEach(function(x,i){var y=T+i*rh3; txt(ctx,x[0],L+62,y+rh3*0.6,C.text,12,'right'); ctx.fillStyle=i===1?C.fly:C.info; ctx.fillRect(sx3(0),y+rh3*0.22,sx3(x[1])-sx3(0),rh3*0.56); txt(ctx,'Độ nhọn '+x[1],sx3(x[1])+4,y+rh3*0.62,C.text,11);}); txt(ctx,'Độ nhọn toàn thị trường bảng 5.2.1–5.2.3 — thành phần bền vững nhọn hơn quan sát',L,18,C.muted,11);}
     else {var s8=['Xây dựng·máy móc','Hàng tiêu dùng tùy ý','Hàng tiêu dùng thiết yếu','Năng lượng·hóa chất','Tài chính','Thép·vật liệu','Viễn thông·CNTT','Đóng tàu·vận tải'], k=[2,4,3,2,3,3,2,1], rh4=(H-T-10)/8, sx4=scaler(0,5,L+80,W-R); s8.forEach(function(n,i){var y=T+i*rh4; txt(ctx,n,L+72,y+rh4*0.62,C.text,11,'right'); for(var q=0;q<k[i];q++){ctx.fillStyle=C.gfp; ctx.fillRect(sx4(q)+2,y+rh4*0.2,sx4(1)-sx4(0)-4,rh4*0.6);}});
-      txt(ctx,'Rough grouping when splitting 8 KOSPI200 sectors into 17 KRX sector indices (layout for illustration)',L,18,C.muted,11);}
+      txt(ctx,'KOSPI200 섹터 8개 → KRX 섹터지수 17개로 나눌 때의 대략적인 갈래 (설명용 배치)',L,18,C.muted,11);}
     stamp(ctx,W,st.l===1?'Bảng gốc 5.2':st.l===0?'Số quan sát trong bảng gốc':STAMP_SIM); });
   for(var i=0;i<4;i++)(function(i){$('#c2l'+i).onclick=function(){st.l=i; ui()}})(i); ui();
 })();
@@ -671,7 +672,7 @@ var ERRS=[['Đính chính câu kết luận','Hiệu ứng dương (+) của USD
  ['Cần ước lượng lại','Bảng 5.4.24 = bảng 5.4.20 (in trùng)','Không có kết quả VKOSPI sau khủng hoảng tài chính','3-5'],
  ['Cần ước lượng lại','Bảng 5.1.3·5.1.8: ước lượng sau khủng hoảng không ổn định','DW 0.641, β₁ 1.015·β₂ −0.724','3-1'],
  ['Đính chính ký hiệu','Ngày bắt đầu phân chia giai đoạn ổn định bảng 5.2.4','2007.01.02 → 2007.08.10 (khớp với 682 quan sát)','3-3'],
- ['Đính chính ký hiệu','Bảng 4.x thống kê mô tả (độ nhọn giai đoạn 2 của năng lượng·hóa chất, độ lệch chuẩn giai đoạn 4 của đóng tàu·vận tải, v.v.)','7.5162 → about 7.03 (back-calculated from JB), 0.2300 → 0.0230, etc., 11 items','2-5·2-6'],
+ ['Đính chính ký hiệu','Bảng 4.x thống kê mô tả (độ nhọn giai đoạn 2 của năng lượng·hóa chất, độ lệch chuẩn giai đoạn 4 của đóng tàu·vận tải, v.v.)','7,5162 → khoảng 7,03 (suy ngược từ JB), 0,2300 → 0,0230 v.v., 11 trường hợp','2-5·2-6'],
  ['Đính chính ký hiệu','Bảng 5.4 Durbin-Watson·dòng số quan sát bị lệch','5.4.5·7·8·12·27·28·29, 5.4.67~69','3-5·3-6'],
  ['Đính chính ký hiệu','Không khớp dấu·không khớp dấu sao·thiếu chữ số','Bảng 5.1~5.4 nhiều ô (ghi chú kiểm tra của từng trang)','3-1~3-6']];
 (function(){
